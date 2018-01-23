@@ -20,13 +20,6 @@ https://github.com/sgusev/GERMLINE
 
 
 
-
-__________________________________________________________________
-
-
-## Recommendations for other HTC workflows
-*Coming soon*
-
 __________________________________________________________________
 
 ## Calculating summary statistics on real data
