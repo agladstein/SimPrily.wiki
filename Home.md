@@ -17,9 +17,3 @@ This is ideal for use with Approximate Bayesian Computation on whole genome or S
 Uses c++ programs macs and GERMLINE. For more information on these programs, see:  
 https://github.com/gchen98/macs  
 https://github.com/sgusev/GERMLINE  
-
-
-__________________________________________________________________
-
-## Common Errors
-Number of simulated segregating sites less than number of sites on template array. Increase size of simulated locus.
